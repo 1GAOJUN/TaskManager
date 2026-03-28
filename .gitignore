@@ -1,0 +1,22 @@
+# IDEA相关配置
+.idea/
+*.iml
+out/
+build/
+
+# Java编译产物
+*.class
+*.jar
+
+# 打包成品
+*.exe
+jre/
+*.zip
+*.log
+
+# 本地私人数据（可选，根据需要开启）
+# task_manager_data/
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
